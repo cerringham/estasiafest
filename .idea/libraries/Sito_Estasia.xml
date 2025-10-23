@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Sito Estasia">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/active-1.0.0.zip!/" />
+      <root url="jar://$PROJECT_DIR$/favicon_io.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
